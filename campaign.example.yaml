@@ -1,0 +1,3 @@
+title: Summer Sale Announcement
+body: |
+  Hi {{.Name}}, check out our summer sale!

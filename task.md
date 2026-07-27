@@ -1,0 +1,2 @@
+The task
+Imagine we have a list of 1,000,000 customer email addresses, and we want to send them a single promotional message — the same email to everyone, personalized with each recipient's name. Build a script (or a small page) that sends this campaign, and make it finish as fast as reasonably possible.
